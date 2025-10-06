@@ -1,0 +1,3 @@
+1001;Phoebus T-shirt;30.0;Black Phoebus artwork t-shirt;Apparel
+1002;Logo Cap;20.0;Beige logo cap;Accessories
+1003;Phoebus EP;25.0;Single vinyl Phoebus EP;Music

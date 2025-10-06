@@ -1,0 +1,20 @@
+{
+  "Accessories" : [ {
+    "articleID" : 1002,
+    "title" : "Logo Cap",
+    "price" : 20.0,
+    "description" : "Beige logo cap"
+  }],
+  "Apparel" : [ {
+    "articleID" : 1001,
+    "title" : "Phoebus T-shirt",
+    "price" : 30.0,
+    "description" : "Black Phoebus artwork t-shirt"
+  }],
+  "Music" : [ {
+    "articleID" : 1003,
+    "title" : "Phoebus EP",
+    "price" : 25.0,
+    "description" : "Single vinyl Phoebus EP"
+  }]
+}
